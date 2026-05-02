@@ -1,0 +1,58 @@
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #009c3b, #ffdf00);
+}
+
+/* Secciòn */
+.Seccion{
+    text-align: Center;
+    padding: 40px;
+    color: white;
+}
+
+.Seccion h1{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.Seccion p {
+    font-size: 40px;
+    margin-bottom:30px;
+}
+
+/* GRID */
+.grid{
+    display: grid;
+    grid-template-columns:repeat(auto-fit, nimax(250px, 1fr));
+    gap:25px;
+    max-width:800px;
+    margin:auto;
+}
+/* Tarjetas */
+.Card{
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 8px 20 px rbga(0,0,0,0.3);
+    transition: all 0.3s ease;
+}
+
+.Card:hover{
+    transform: translateY(-10px) scale(1.03);
+}
+/* IMAGEN */
+.Card img{
+    width:100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* Texto */
+.Card h2{
+    color:#009c3b;
+    margin:10px 0;   
+}
+.Card p{
+    color:#333;
+    padding:0 15px 20px;
+}
