@@ -6,6 +6,62 @@ Margin:0;
 padding: 0;
 }
 
+.navegador{
+    background-color:rgba(255, 80, 5, 0.6) ;
+    display: flex;
+    align-items: center;
+    border-radius: 50PX;
+    padding: 10px 20px;
+    width: 1213px;
+    justify-content: space-between;
+}
+
+.caja-buscador{
+    background-color: white;
+    display: flex;
+    align-items: center;
+    border-radius: 20px;
+    padding: 2px 10px;
+}
+
+.caja-buscador input{
+    border: none;
+    outline: none;
+    background: none;
+    padding: 8px;
+    font-size: 16px;
+}
+
+.caja-buscador button{
+    background: none;
+    border:none;
+    cursor: pointer;
+    font-size: 18px;
+    padding: 0;    
+}
+
+.boton {
+    color: white;
+    font-weight: bold;
+    max-width: 30px;
+}
+
+.navegador ul{
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+.navegador ul li a {
+    text-decoration: none;
+    color: white;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 60px;
+}
+
 /* Secciòn Principal */
 .Comida{
     text-align: center;
@@ -25,12 +81,18 @@ padding: 0;
 
 /* Titulo */
 h1{
-    font-size: 40px;
+    background-color:rgba(255, 80, 5, 0.6);
+    text-align: center;
+    color: aliceblue;
+    font-size: 50px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    width: 1250px;
+    border-radius: 25PX;
 }
 
 /* Texto bajo del titulo */
  p{
-font-size: 18px;
+font-size: 30px;
 }
 /* Contenedor de tarjetas */
 .Contenedor{
