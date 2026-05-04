@@ -1,14 +1,16 @@
 body{
-    margin:0;
-    font-family: Arial, Helvetica, sans-serif;
-    background: linear-gradient(135deg, #009c3b, #ffdf00);
+background-image: url(brasil.jpg);
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+background-repeat: no-repeat;
 }
 
 /* Secciòn */
 .Seccion{
     text-align: Center;
     padding: 40px;
-    color: white;
+    color: rgb(252, 252, 252);
 }
 
 .Seccion h1{
